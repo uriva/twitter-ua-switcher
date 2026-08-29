@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitter/X UA Switcher</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="title">UA Switcher</div>
+          <div class="subtitle">Windows Chrome Spoof</div>
+        </div>
+      </div>
+      <span class="version-tag">v1.0</span>
+    </header>
+
+    <div class="toggle-card">
+      <div class="toggle-info">
+        <div class="status-indicator">
+          <span class="status-dot" id="statusDot"></span>
+          <span class="status-text" id="statusText">Active</span>
+        </div>
+        <div class="toggle-desc">Spoofing on x.com & twitter.com</div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="toggleSwitch" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="tab-status" id="tabStatusCard">
+      <div class="tab-status-icon" id="tabStatusIcon">●</div>
+      <div class="tab-status-text" id="tabStatusText">Checking current tab...</div>
+    </div>
+
+    <div class="section-title">ACTIVE SPOOF PROFILE</div>
+
+    <div class="profile-card">
+      <div class="profile-row">
+        <span class="label">Operating System</span>
+        <span class="value">Windows 10 / 11 (64-bit)</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Browser Engine</span>
+        <span class="value">Google Chrome 133</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Platform (JS)</span>
+        <span class="value">Win32</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Client Hints</span>
+        <span class="value">Windows / x86</span>
+      </div>
+    </div>
+
+    <div class="ua-box">
+      <div class="ua-header">
+        <span>User-Agent String</span>
+        <button id="copyBtn" class="copy-btn" title="Copy User-Agent">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span id="copyLabel">Copy</span>
+        </button>
+      </div>
+      <div class="ua-content" id="uaString">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-secondary" id="openXBtn">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+        Open X.com
+      </button>
+      <button class="btn btn-primary" id="reloadTabBtn">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M23 4v6h-6"></path>
+          <path d="M1 20v-6h6"></path>
+          <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+        </svg>
+        Reload Tab
+      </button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
